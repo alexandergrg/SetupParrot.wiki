@@ -36,6 +36,7 @@
 5.- Instalamos kitty 
 > * `sudo apt install kitty -y`
 
-6.- Creamos la carpeta `.config/bspwm/scripts/` creamos el archivo `~/.config/bspwm/scripts/bspwm_resize`, y agregamos las siguientes configuraciones
+6.- Creamos la carpeta `.config/bspwm/scripts/` creamos el archivo `~/.config/bspwm/scripts/bspwm_resize`, y agregamos las siguientes configuraciones.
+> * `mkdir -p ~/.config/bspwm/scripts`
 > * [Configuracioes bspwm_resize](https://github.com/alexandergrg/SetupParrot/blob/main/bspwm_resize)
 
