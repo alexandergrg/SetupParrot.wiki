@@ -22,14 +22,22 @@
 > - `mkdir -p ~/.config/bspwm`
 > - `mkdir -p ~/.config/sxhkd`
 
-2. Copiamos los archivos de bspwmrc y sxhkd de la ruta ~/Downloads/bspwm/examples/
+2. Copiamos los archivos de `bspwmrc `y `sxhkdrc `de la ruta `~/Downloads/bspwm/examples/`
 
 > * `cp ~/Downloads/bspwm/examples/bspwmrc ~/.config/bspwm`
 > * `cp ~/Downloads/bspwm/examples/sxhkdrc ~/.config/sxhkd`
 
-3. Dar permisos de ejecución 
+3. Dar permisos de ejecución al archivo `bspwmrc`
 
 > * `chmod +x ~/.config/bspwm/bspwmrc`
+
+4. Modificar el archivo `~/.config/sxhkd/sxhkdrc` y validar las configuraciones del siguiente link:
+
+> * [Configuraciones sxhkdrc](https://github.com/alexandergrg/SetupParrot/blob/main/sxhkdrc)
+
+5.- Instalamos kitty 
+
+> * `sudo apt install kitty -y`
 
 Para que lo tengáis más accesible, por aquí os comparto el archivo de configuración ‘sxhkdrc‘ que hemos toqueteado para esta clase:
 
