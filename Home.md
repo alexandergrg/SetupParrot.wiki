@@ -15,3 +15,16 @@
 3. Para instalar cada uno de estos, lo que debéis hacer es meteros en ambos directorios por separado y ejecutar los comandos ‘make‘ y ‘sudo make install‘.
 
 4. Finalmente, instalaremos ‘bspwm‘ con el comando ‘sudo apt install bspwm‘.
+
+
+## Step 2 
+### Configurando el Sxhkd
+
+Para que lo tengáis más accesible, por aquí os comparto el archivo de configuración ‘sxhkdrc‘ que hemos toqueteado para esta clase:
+
+https://hack4u.io/wp-content/uploads/2022/09/sxhkdrc.txt
+Asimismo, por aquí os comparto el script ‘bspwm_resize‘:
+
+https://hack4u.io/wp-content/uploads/2022/09/bspwm_resize.txt
+Acordaros de quitar la extensión ‘.txt‘ una vez lo depositéis en vuestra máquina de Parrot.
+
