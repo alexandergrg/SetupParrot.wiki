@@ -40,3 +40,12 @@
 
 8.- Instalación de la Polybar
 > * `sudo apt install polybar -y`
+
+## Step 3 - Instalación de la Polybar
+
+1.- Instalar una serie de dependencias previas a la instalación de la Polybar
+> * `apt install cmake cmake-data pkg-config python3-sphinx libcairo2-dev libxcb1-dev libxcb-util0-dev libxcb-randr0-dev libxcb-composite0-dev python3-xcbgen xcb-proto libxcb-image0-dev libxcb-ewmh-dev libxcb-icccm4-dev libxcb-xkb-dev libxcb-xrm-dev libxcb-cursor-dev libasound2-dev libpulse-dev libjsoncpp-dev libmpdclient-dev libuv1-dev libnl-genl-3-dev`
+
+2.- Posteriormente, debéis clonar en vuestra carpeta de descargas el repositorio de la polybar:
+> * `git clone --recursive https://github.com/polybar/polybar`
+
