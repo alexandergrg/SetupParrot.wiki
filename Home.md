@@ -31,7 +31,7 @@
 
 > * `chmod +x ~/.config/bspwm/bspwmrc`
 
-4. Modificar el archivo `~/.config/sxhkd/sxhkdrc` y validar las configuraciones del siguiente link:
+4. Modificar el archivo `~/.config/sxhkd/sxhkdrc` y verificar que se mantenga las configuraciones del siguiente link:
 
 > * [Configuraciones sxhkdrc](https://github.com/alexandergrg/SetupParrot/blob/main/sxhkdrc)
 
