@@ -1,8 +1,6 @@
 # SetupParrot
-## Step 1
-### Instalando Bspwm y Sxhkd
+## Step 1 - Instalando Bspwm y Sxhkd
 1. En resumen, primeramente ejecutaremos el siguiente comando:
-
 > - `apt install build-essential git vim xcb libxcb-util0-dev libxcb-ewmh-dev libxcb-randr0-dev libxcb-icccm4-dev libxcb-keysyms1-dev libxcb-xinerama0-dev libasound2-dev libxcb-xtest0-dev libxcb-shape0-dev`
 
 2. Posteriormente, aplicaremos una actualización del sistema con el comando ‘apt update‘. Acto seguido, tenéis que dirigiros a la carpeta de descargas de vuestro equipo y descargar los proyectos ‘bswpm‘ y ‘sxhkd‘ con los siguientes comandos:
@@ -14,16 +12,13 @@
 4. Finalmente, instalaremos ‘bspwm‘. 
 > * ‘sudo apt install bspwm‘.
 
-## Step 2 
-### Configurando el Sxhkd
+## Step 2 - Configurando el Sxhkd
 
 1. Creamos los directorios bspwm y sxhkd, esto se debe ejecutar con el usuario no privilegiado
-
 > - `mkdir -p ~/.config/bspwm`
 > - `mkdir -p ~/.config/sxhkd`
 
 2. Copiamos los archivos de `bspwmrc `y `sxhkdrc `de la ruta `~/Downloads/bspwm/examples/`
-
 > * `cp ~/Downloads/bspwm/examples/bspwmrc ~/.config/bspwm`
 > * `cp ~/Downloads/bspwm/examples/sxhkdrc ~/.config/sxhkd`
 
