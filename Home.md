@@ -40,3 +40,6 @@
 > * `mkdir -p ~/.config/bspwm/scripts`
 > * [Configuraciones bspwm_resize](https://github.com/alexandergrg/SetupParrot/blob/main/bspwm_resize)
 
+7.- Asignamos permisos de ejecución.
+> * `chmod +x ~/.config/bspwm/scripts/bspwm_resize`
+
