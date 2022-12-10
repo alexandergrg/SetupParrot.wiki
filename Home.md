@@ -116,6 +116,11 @@
 > * `sudo chown -R usuario:usuario kitty`
 > * `mv ~/Downloads/kitty-0.26.5-x86_64.txz /opt/kitty`
 > * `tar -xvf kitty-0.26.5-x86_64.txz`
+> * `rm -rf kitty-0.26.5-x86_64.txz`
+
+8.- Cambiamos de sesion a root con el comando `sudo -i
+
+> * `cp /home/usuario/.config/kitty/* .`
 
 
 8.- Dar permisos al archivo `/usr/local/zsh/site-functions/_bsp`, el usuario deber ser el usuario logueado
