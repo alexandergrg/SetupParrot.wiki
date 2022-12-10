@@ -27,6 +27,7 @@
 
 4. Modificar el archivo `~/.config/sxhkd/sxhkdrc` y verificar que se mantenga las configuraciones del siguiente link:
 > * [Configuraciones sxhkdrc](https://github.com/alexandergrg/SetupParrot/blob/main/sxhkdrc)
+
 **Nota.-** Verificar que despues de la ruta /home/, mantenga su usuario creado o logueado
 
 5.- Instalamos kitty y locate 
