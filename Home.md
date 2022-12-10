@@ -73,8 +73,8 @@
 > * `ninja -C build`
 > * `sudo ninja -C build install`
 
-5.- Cerrar la sesion u volvemos abrrir con ventamas bspwm 
-
+5.- Cerrar la sesion y al volver a iniciar la sesion cambiamos el entorno de ventamas y escogemos bspwm 
 ![image](https://user-images.githubusercontent.com/12953259/206817992-d16e8161-9e88-4bbd-9ee9-d26eac72c641.png)
 
+**Nota.-** al Iniciar la sesion no mostraá ningun contenido por lo que podemos utilizar las teclas `control + enter `, para abrir una bash.
 
