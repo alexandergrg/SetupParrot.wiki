@@ -118,10 +118,16 @@
 > * `tar -xvf kitty-0.26.5-x86_64.txz`
 > * `rm -rf kitty-0.26.5-x86_64.txz`
 
-8.- Cambiamos de sesion a root con el comando `sudo -i
-
+8.- Cambiamos de sesion a root con el comando `sudo -i`
 > * `cp /home/usuario/.config/kitty/* /root/.config/kitty/`
 
+9.- Instalar feh
+> * `sudo apt install feh -y`
 
-8.- Dar permisos al archivo `/usr/local/zsh/site-functions/_bsp`, el usuario deber ser el usuario logueado
+## Step 5 - Configurando Feh y desplegando la Polybar
+
+1.- Descargamos las siguientes herramientas, para que visualizar imagenes en al consola.
+> * `sudo apt install imagemagick -y`
+
+9.- Dar permisos al archivo `/usr/local/zsh/site-functions/_bsp`, el usuario deber ser el usuario logueado
 > * `sudo chowm root:root /usr/local/zsh/site-functions/_bsp`
