@@ -148,6 +148,11 @@
 > * `echo '~/.config/polybar/./launch.sh' >> ~/.config/bspwm/bspwmrc`
 > * `sudo cp ~/Downloads/blue-sky/polybar/fonts/* /usr/share/fonts/truetype`
 
+## Step 6 - Configurando los bordeados, las sombras y los difuminados con Picom
+
+1.- Crear la carpeta picom y agrear el archivo picom.conf
+> * `mkdir -r ~/.config/picom`
+> * `touch ~/.config/picom/picom.conf` y copiar la configuración [picom.conf](https://github.com/alexandergrg/SetupParrot/blob/main/picom.conf)
 
 
 
