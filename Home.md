@@ -87,5 +87,8 @@
 1.- Vamos a descargar las fuentes por lo que vamos la ruta `/usr/local/share/fonts`
 > * `cd /usr/local/share/fonts`
 
-2.- Descargamos la fuente _Hack Nerd Fonts_ de la ruta 
+2.- Descargamos la fuente _Hack Nerd Fonts_ de la siguiente ruta y se guardara en al ruta de `/Downloads`
 > * [Link HarhNerdFonts](https://www.nerdfonts.com/font-downloads)
+
+3.- Movemos el archivo de la carpeta downloads 
+> * `mv ~/Downloads/Hack.zip /usr/local/share/fonts`
