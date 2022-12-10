@@ -138,6 +138,13 @@
 4.- Descargamos el repositorio de [blue-sky](https://github.com/VaughnValle/blue-sky.git) en la carpeta downloads.
 > * `git clone https://github.com/VaughnValle/blue-sky.git`
 
+5.- Ingresamos a la carpeta blue-sky/polybar
+> * `cd /home/usuario/Downloads/blue-sky/polybar`
+
+
+
+
+
 
 9.- Dar permisos al archivo `/usr/local/zsh/site-functions/_bsp`, el usuario deber ser el usuario logueado
 > * `sudo chowm root:root /usr/local/zsh/site-functions/_bsp`
