@@ -76,5 +76,5 @@
 5.- Cerrar la sesion y al volver a iniciar la sesion cambiamos el entorno de ventamas y escogemos bspwm 
 ![image](https://user-images.githubusercontent.com/12953259/206817992-d16e8161-9e88-4bbd-9ee9-d26eac72c641.png)
 
-**Nota.-** al Iniciar la sesion no mostraá ningun contenido por lo que podemos utilizar las teclas `control + enter `, para abrir una bash.
+**Nota.-** al Iniciar la sesión no mostrará ningún contenido, por lo que, podemos utilizar las teclas `control + enter `, para abrir una bash.
 
