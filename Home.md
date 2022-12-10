@@ -141,7 +141,8 @@
 5.- Ingresamos a la carpeta blue-sky/polybar
 > * `cd /home/usuario/Downloads/blue-sky/polybar`
 
-
+6.- Copiamos los archivos de la carpeta polybar
+> * `cp -r /home/usuario/Downloads/blue-sky/polybar/* .config/polybar`
 
 
 
