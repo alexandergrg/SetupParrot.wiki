@@ -120,7 +120,7 @@
 
 8.- Cambiamos de sesion a root con el comando `sudo -i
 
-> * `cp /home/usuario/.config/kitty/* .`
+> * `cp /home/usuario/.config/kitty/* /root/.config/kitty/`
 
 
 8.- Dar permisos al archivo `/usr/local/zsh/site-functions/_bsp`, el usuario deber ser el usuario logueado
