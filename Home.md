@@ -67,8 +67,8 @@
 
 3.- Una vez hecho, nos metemos en el directorio creado y ejecutamos los siguientes comandos:
 
-> * `git submodule update –init –recursive [Son 2 guiones donde pone ‘init‘ y ‘recursive‘]`
-> * `meson –buildtype=release . build [Son 2 guiones donde pone ‘buildtype‘] `
+> * `git submodule update --init --recursive`
+> * `meson --buildtype=release . build`
 > * `ninja -C build`
 > * `sudo ninja -C build install`
 
