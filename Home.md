@@ -10,7 +10,7 @@
 3. Para instalar cada uno de estos, lo que debéis hacer es meteros en ambos directorios por separado y ejecutar los comandos ‘make‘ y ‘sudo make install‘.
 
 4. Finalmente, instalaremos ‘bspwm‘. 
-> * ‘sudo apt install bspwm‘.
+> * ‘sudo apt install bspwm -y‘.
 
 ## Step 2 - Configurando el Sxhkd
 
