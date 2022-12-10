@@ -101,6 +101,7 @@
 
 5.- Instalamos zsh con el siguiente comando
 > * `sudo apt install zsh -y`
+> * `sudo apt install zsh-* -y`
 
 6.- Dentro dela ruta `~/.config/kitty`, creamos los archivos `kitty.conf` y color.ini
 > * `touch kitty.conf color.ini`
