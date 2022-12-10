@@ -74,5 +74,7 @@
 > * `sudo ninja -C build install`
 
 5.- Cerrar la sesion u volvemos abrrir con ventamas bspwm 
-![image](https://user-images.githubusercontent.com/12953259/206817773-fdaee0e9-c6d9-45d2-b320-232ed2423a10.png)
+
+![image](https://user-images.githubusercontent.com/12953259/206817992-d16e8161-9e88-4bbd-9ee9-d26eac72c641.png)
+
 
