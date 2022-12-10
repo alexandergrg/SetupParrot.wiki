@@ -88,4 +88,4 @@
 > * `cd /usr/local/share/fonts`
 
 2.- Descargamos la fuente _Hack Nerd Fonts_ de la ruta 
-> * `[Hack Nerd Fonts](https://www.nerdfonts.com/font-downloads)`
+> * [Link HarhNerdFonts](https://www.nerdfonts.com/font-downloads)
