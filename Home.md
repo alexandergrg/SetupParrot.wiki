@@ -153,7 +153,7 @@
 1.- Crear la carpeta picom y agrear el archivo picom.conf
 > * `mkdir -r ~/.config/picom`
 > * `touch ~/.config/picom/picom.conf` y copiar la configuración [picom.conf](https://github.com/alexandergrg/SetupParrot/blob/main/picom.conf)
-
+> * `echo 'picom &' >> ~/.config/bspwm/bspwmrc`
 
 
 
