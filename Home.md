@@ -90,5 +90,7 @@
 2.- Descargamos la fuente _Hack Nerd Fonts_ de la siguiente ruta y se guardara en al ruta de `/Downloads`
 > * [Link HarhNerdFonts](https://www.nerdfonts.com/font-downloads)
 
-3.- Movemos el archivo de la carpeta downloads 
-> * `mv ~/Downloads/Hack.zip /usr/local/share/fonts`
+3.- Movemos el archivo de la carpeta downloads y descomprimimos
+> * `sudo mv ~/Downloads/Hack.zip /usr/local/share/fonts`
+> * `sudo unzip /usr/local/share/fonts/Hack.zip`
+> * `sudo rm -rf /usr/local/share/fonts/Hack.zip`
