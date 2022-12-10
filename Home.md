@@ -112,8 +112,9 @@
 
 7.- Descargar los archivos de kitty de ruta [Linux arm64 binary bundle](https://github.com/kovidgoyal/kitty/releases/download/v0.26.5/kitty-0.26.5-x86_64.txz), y creamos la carpeta `/opt/kitty`
 > * `cd /opt`
-> * `mkdir kitty`
+> * `sudo mkdir kitty`
 > * `sudo chown -R usuario:usuario kitty`
+> * `sudo mv ~/Downloads/kitty-0.26.5-x86_64.txz /opt/kitty`
 
 
 8.- Dar permisos al archivo `/usr/local/zsh/site-functions/_bsp`, el usuario deber ser el usuario logueado
