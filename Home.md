@@ -82,3 +82,8 @@
 
 **Nota.-** al Iniciar la sesión no mostrará ningún contenido, por lo que, podemos utilizar las teclas `control + enter `, para abrir una bash.
 
+## Step 5 - Configurando la Kitty, fuentes y Feh
+
+1.- Vamos a descargar las fuentes por lo que vamos la ruta `/usr/local/share/fonts`
+> * `cd /usr/local/share/fonts`
+
