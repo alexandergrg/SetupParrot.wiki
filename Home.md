@@ -42,9 +42,6 @@
 7.- Asignamos permisos de ejecución.
 > * `chmod +x ~/.config/bspwm/scripts/bspwm_resize`
 
-8.- Instalación de la Polybar
-> * `sudo apt install polybar -y`
-
 ## Step 3 - Instalación de la Polybar
 
 1.- Instalar una serie de dependencias previas a la instalación de la Polybar
