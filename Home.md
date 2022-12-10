@@ -94,3 +94,12 @@
 > * `sudo mv ~/Downloads/Hack.zip /usr/local/share/fonts`
 > * `sudo unzip /usr/local/share/fonts/Hack.zip`
 > * `sudo rm -rf /usr/local/share/fonts/Hack.zip`
+
+4.- Vamos a configurar la kitty, creamos el directorio `~/.config/kitty`
+> * `~/.config/kitty`
+> * `cd ~/.config/kitty`
+
+5.- Dentro dela ruta `~/.config/kitty`, creamos los archivos `kitty.conf` y color.ini
+> * `touch kitty.conf color.ini`
+> * [Configuración color.ini](https://github.com/alexandergrg/SetupParrot/blob/main/color.ini)
+> * [Configuración kitty.conf](https://github.com/alexandergrg/SetupParrot/blob/main/kitty.conf)
