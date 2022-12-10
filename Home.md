@@ -144,6 +144,11 @@
 6.- Copiamos los archivos de la carpeta polybar
 > * `cp -r /home/usuario/Downloads/blue-sky/polybar/* .config/polybar`
 
+7.- Agregamos el archivo launch.sh, al archivo bspwmrc y copiamos las fuentes a la ruta `/usr/share/fonts/truetype`
+> * `echo '~/.config/polybar/./launch.sh' >> ~/.config/bspwm/bspwmrc`
+> * `sudo cp ~/Downloads/blue-sky/polybar/fonts/* /usr/share/fonts/truetype`
+
+
 
 
 
