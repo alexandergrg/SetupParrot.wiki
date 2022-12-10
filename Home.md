@@ -28,8 +28,10 @@
 4. Modificar el archivo `~/.config/sxhkd/sxhkdrc` y verificar que se mantenga las configuraciones del siguiente link:
 > * [Configuraciones sxhkdrc](https://github.com/alexandergrg/SetupParrot/blob/main/sxhkdrc)
 
-5.- Instalamos kitty 
+5.- Instalamos kitty y locate 
 > * `sudo apt install kitty -y`
+> * `sudo apt install locate -y`
+> * `updatedb`
 
 6.- Creamos la carpeta `.config/bspwm/scripts/` creamos el archivo `~/.config/bspwm/scripts/bspwm_resize`, y agregamos las siguientes configuraciones.
 > * `mkdir -p ~/.config/bspwm/scripts`
