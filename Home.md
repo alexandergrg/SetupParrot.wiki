@@ -129,5 +129,9 @@
 1.- Descargamos las siguientes herramientas, para que visualizar imagenes en al consola.
 > * `sudo apt install imagemagick -y`
 
+2.- Previsualizamos la imagen que vamos utlizar de fondo, con la herramienta kitty
+> * `+kitten icat fondo1.jpg`
+
+
 9.- Dar permisos al archivo `/usr/local/zsh/site-functions/_bsp`, el usuario deber ser el usuario logueado
 > * `sudo chowm root:root /usr/local/zsh/site-functions/_bsp`
