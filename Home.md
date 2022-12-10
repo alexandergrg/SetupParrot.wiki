@@ -130,8 +130,10 @@
 > * `sudo apt install imagemagick -y`
 
 2.- Previsualizamos la imagen que vamos utlizar de fondo, con la herramienta kitty
-> * `+kitten icat fondo1.jpg`
+> * `kitty +kitten icat fondo1.jpg`
 
+3.- Agregamos la configuraciones de feh a bspwmrc para establecer inicio del fonfo.
+> * `echo "feh --bg-fill /home/usuario/Desktop/fondo/fondo1.jpg"` >> /home/usuario/.config/bspwm/bspwmrc
 
 9.- Dar permisos al archivo `/usr/local/zsh/site-functions/_bsp`, el usuario deber ser el usuario logueado
 > * `sudo chowm root:root /usr/local/zsh/site-functions/_bsp`
