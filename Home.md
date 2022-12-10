@@ -62,7 +62,7 @@
 > * `apt install meson libxext-dev libxcb1-dev libxcb-damage0-dev libxcb-xfixes0-dev libxcb-shape0-dev libxcb-render-util0-dev libxcb-render0-dev libxcb-composite0-dev libxcb-image0-dev libxcb-present-dev libxcb-xinerama0-dev libpixman-1-dev libdbus-1-dev libconfig-dev libgl1-mesa-dev libpcre2-dev libevdev-dev uthash-dev libev-dev libx11-xcb-dev libxcb-glx0-dev -y`
 
 2.- nstalar `rofi`, mediante la ejecución del siguiente comando:
-> * `apt install rofi`
+> * `sudo apt install rofi -y`
 
 3.- Posteriormente, descargamos el repositorio picom a través del siguiente comando ejecutado en la carpeta de descargas:
 > * `git clone https://github.com/ibhagwan/picom.git`
