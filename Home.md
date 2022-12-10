@@ -99,7 +99,10 @@
 > * `~/.config/kitty`
 > * `cd ~/.config/kitty`
 
-5.- Dentro dela ruta `~/.config/kitty`, creamos los archivos `kitty.conf` y color.ini
+5.- Instalamos zsh con el siguiente comando
+> * `sudo apt install zsh -y`
+
+6.- Dentro dela ruta `~/.config/kitty`, creamos los archivos `kitty.conf` y color.ini
 > * `touch kitty.conf color.ini`
 > * [Configuración color.ini](https://github.com/alexandergrg/SetupParrot/blob/main/color.ini)
 > * [Configuración kitty.conf](https://github.com/alexandergrg/SetupParrot/blob/main/kitty.conf)
