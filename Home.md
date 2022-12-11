@@ -60,7 +60,7 @@
 ## Step 4 - Instalación de Picom y retocando el sxhkdrc
 
 1.- instalar ciertas dependencias previas:
-> * `apt install meson libxext-dev libxcb1-dev libxcb-damage0-dev libxcb-xfixes0-dev libxcb-shape0-dev libxcb-render-util0-dev libxcb-render0-dev libxcb-composite0-dev libxcb-image0-dev libxcb-present-dev libxcb-xinerama0-dev libpixman-1-dev libdbus-1-dev libconfig-dev libgl1-mesa-dev libpcre2-dev libevdev-dev uthash-dev libev-dev libx11-xcb-dev libxcb-glx0-dev -y`
+> * `sudo apt install meson libxext-dev libxcb1-dev libxcb-damage0-dev libxcb-xfixes0-dev libxcb-shape0-dev libxcb-render-util0-dev libxcb-render0-dev libxcb-composite0-dev libxcb-image0-dev libxcb-present-dev libxcb-xinerama0-dev libpixman-1-dev libdbus-1-dev libconfig-dev libgl1-mesa-dev libpcre2-dev libevdev-dev uthash-dev libev-dev libx11-xcb-dev libxcb-glx0-dev -y`
 
 2.- Instalar `rofi`, mediante la ejecución del siguiente comando:
 > * `sudo apt install rofi -y`
@@ -85,7 +85,7 @@
 > * `cd /usr/local/share/fonts`
 
 2.- Descargamos la fuente _Hack Nerd Fonts_ de la siguiente ruta y se guardara en al ruta de `/Downloads`
-> * [Link HarhNerdFonts](https://www.nerdfonts.com/font-downloads)
+> * [Link HarhNerdFonts](https://github.com/ryanoasis/nerd-fonts/releases/download/v2.2.2/Hack.zip)
 
 3.- Movemos el archivo de la carpeta downloads y descomprimimos
 > * `sudo mv ~/Downloads/Hack.zip /usr/local/share/fonts`
