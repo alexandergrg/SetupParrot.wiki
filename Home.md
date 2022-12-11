@@ -52,7 +52,7 @@
 
 3.- Una vez hecho, ingresamos a la carpeta creada `polybar` resultante de haber clonado previamente el repositorio y ejecutar los siguientes comandos:
 > * `mkdir build`
-> * `cd build`
+> * `cd ~/Downloads/polybar/build`
 > * `cmake ..`
 > * `make -j$(nproc)`
 > * `sudo make install`
