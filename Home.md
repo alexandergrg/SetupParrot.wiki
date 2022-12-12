@@ -171,7 +171,7 @@
 > * `git clone --depth=1 https://github.com/romkatv/powerlevel10k.git ~/powerlevel10k`
 > * `echo 'source ~/powerlevel10k/powerlevel10k.zsh-theme' >>~/.zshrc`
 
-## Step 9 - instalando batcat, lsd, fzf y ranger
+## Step 9 - instalando batcat, lsd y fzf.
 
 1.- Configurar el archivo `~/.zshrc`
 > * [Configuración zshrc](https://github.com/alexandergrg/SetupParrot/blob/main/zshrc)
