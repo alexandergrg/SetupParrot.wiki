@@ -179,3 +179,6 @@
 2.- Configurar archivo batcat
 > [Github batcat](https://github.com/sharkdp/bat/releases/download/v0.22.1/bat_0.22.1_amd64.deb)
 
+3.- Instalamos bat con el comando dpkg
+> * `sudo dpkg -i ~/Downloads/bat_0.22.1_amd64.deb`
+
