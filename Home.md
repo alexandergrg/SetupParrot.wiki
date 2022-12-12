@@ -164,6 +164,9 @@
 3.- Dar permisos al archivo `/usr/local/zsh/site-functions/_bsp`, como usuario y grupo root
 > * `chown root:root /usr/local/share/zsh/site-functions/_bspc`
 
+4.- Creamos un enlace simbólico de la configuración `.zshrc` al usuario root
+> * `ln -s -f /home/usuariologueado/.zshrc /root/.zshrc`
+
 4.- Repetimos el paso 1 pero logueado como usuario root, y en la carpeta home, y despues repetimos el paso 2.
 > * `git clone --depth=1 https://github.com/romkatv/powerlevel10k.git ~/powerlevel10k`
 > * `echo 'source ~/powerlevel10k/powerlevel10k.zsh-theme' >>~/.zshrc`
