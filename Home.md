@@ -183,4 +183,4 @@
 > * `sudo dpkg -i ~/Downloads/bat_0.22.1_amd64.deb`
 
 4.- Instalamos ls con el comando dpkg, descargar el archivo de la siguiente ruta [Github lsd](https://github.com/Peltoche/lsd/releases/download/0.23.1/lsd_0.23.1_amd64.deb)
-> * `sudo dpkg -i ~/Downloads/bat_0.22.1_amd64.deb`
+> * `sudo dpkg -i ~/Downloads/lsd_0.23.1_amd64.deb`
