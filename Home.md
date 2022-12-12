@@ -166,4 +166,4 @@
 > * `echo 'source ~/powerlevel10k/powerlevel10k.zsh-theme' >>~/.zshrc`
 
 4.- Dar permisos al archivo `/usr/local/zsh/site-functions/_bsp`, como usuario y grupo root
-> * `sudo chowm root:root /usr/local/zsh/site-functions/_bsp`
+> * `sudo chown root:root /usr/local/share/zsh/site-functions/_bsp`
