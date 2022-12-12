@@ -162,7 +162,7 @@
 2.- Despues Ejecutamos zsh, con el usuario no privelegiado y configuramos el template de acuerdo a las necesidades.
 
 3.- Dar permisos al archivo `/usr/local/zsh/site-functions/_bsp`, como usuario y grupo root
-> * `chown root:root /usr/local/share/zsh/site-functions/_bsp`
+> * `chown root:root -R /usr/local/share/zsh/site-functions/_bsp`
 
 4.- Repetimos el paso 1 pero logueado como usuario root, y en la carpeta home, y despues repetimos el paso 2.
 > * `git clone --depth=1 https://github.com/romkatv/powerlevel10k.git ~/powerlevel10k`
