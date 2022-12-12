@@ -155,7 +155,7 @@
 
 ## Step 8 - Configurando la ZSH e instalando Powerlevel10k
 
-Descargamos el repositorio de powerlevel10k de github.
+Descargamos el repositorio de powerlevel10k de github, esto se debe ejecutar en la carpeta home del usuario
 
 > * `git clone --depth=1 https://github.com/romkatv/powerlevel10k.git ~/powerlevel10k`
 > * `echo 'source ~/powerlevel10k/powerlevel10k.zsh-theme' >>~/.zshrc`
