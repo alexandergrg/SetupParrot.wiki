@@ -174,7 +174,7 @@
 ## Step 9 - instalando batcat, lsd, fzf y ranger
 
 1.- Configurar el archivo `~/.zshrc`
-> * `[Configuración zshrc](https://github.com/alexandergrg/SetupParrot/blob/main/zshrc)`
+> * [Configuración zshrc](https://github.com/alexandergrg/SetupParrot/blob/main/zshrc)
 
 
 
