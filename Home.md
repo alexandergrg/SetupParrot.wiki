@@ -176,7 +176,6 @@
 1.- Configurar el archivo `~/.zshrc`
 > * [Configuración zshrc](https://github.com/alexandergrg/SetupParrot/blob/main/zshrc)
 
-2.- Configurar el archivo `~/.zshrc`
-
+2.- Configurar archivo batcat
 > [Github batcat](https://github.com/sharkdp/bat/releases/download/v0.22.1/bat_0.22.1_amd64.deb)
 
