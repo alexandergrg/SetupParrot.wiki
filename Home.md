@@ -188,3 +188,7 @@
 5.- Instalación de fzf de github, esto se debe ejecutar para usuario root y el logueado
 > * `git clone --depth 1 https://github.com/junegunn/fzf.git ~/.fzf`
 > * `~/.fzf/install`
+
+6.- En el archivo `.config/bspwm/bspwmrc`, agrega al inicio la configuiración para java script
+> * `wmname LG3D &`
+
