@@ -147,10 +147,11 @@
 
 ## Step 7 - Configurando los bordeados, las sombras y los difuminados con Picom
 
-1.- Crear la carpeta picom y agrear el archivo picom.conf
-> * `mkdir -r ~/.config/picom`
+1.- Crear la carpeta picom y agregar el archivo picom.conf
+> * `mkdir -p ~/.config/picom`
 > * `touch ~/.config/picom/picom.conf` y copiar la configuración [picom.conf](https://github.com/alexandergrg/SetupParrot/blob/main/picom.conf)
 > * `echo 'picom &' >> ~/.config/bspwm/bspwmrc`
+> * `echo 'bspc config border_width 0' >> ~/.config/bspwm/bspwmrc` # Esta configuración quita los bordes 
 
 
 
