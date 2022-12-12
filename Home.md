@@ -165,5 +165,5 @@
 > * `git clone --depth=1 https://github.com/romkatv/powerlevel10k.git ~/powerlevel10k`
 > * `echo 'source ~/powerlevel10k/powerlevel10k.zsh-theme' >>~/.zshrc`
 
-9.- Dar permisos al archivo `/usr/local/zsh/site-functions/_bsp`, como usuario y grupo root
+4.- Dar permisos al archivo `/usr/local/zsh/site-functions/_bsp`, como usuario y grupo root
 > * `sudo chowm root:root /usr/local/zsh/site-functions/_bsp`
