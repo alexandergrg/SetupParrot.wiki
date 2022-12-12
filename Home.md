@@ -184,3 +184,7 @@
 
 4.- Instalamos ls con el comando dpkg, descargar el archivo de la siguiente ruta [Github lsd](https://github.com/Peltoche/lsd/releases/download/0.23.1/lsd_0.23.1_amd64.deb)
 > * `sudo dpkg -i ~/Downloads/lsd_0.23.1_amd64.deb`
+
+5.- Instalación de fzf de github, esto se debe ejecutar para usuario root y el logueado
+> * `git clone --depth 1 https://github.com/junegunn/fzf.git ~/.fzf`
+> * `~/.fzf/install`
