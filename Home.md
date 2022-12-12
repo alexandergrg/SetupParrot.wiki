@@ -155,11 +155,15 @@
 
 ## Step 8 - Configurando la ZSH e instalando Powerlevel10k
 
-Descargamos el repositorio de powerlevel10k de github, esto se debe ejecutar en la carpeta home del usuario
-
+1.- Descargamos el repositorio de powerlevel10k de github, esto se debe ejecutar en la carpeta home del usuario
 > * `git clone --depth=1 https://github.com/romkatv/powerlevel10k.git ~/powerlevel10k`
 > * `echo 'source ~/powerlevel10k/powerlevel10k.zsh-theme' >>~/.zshrc`
 
+2.- Despues Ejecutamos zsh, con el usuario no privelegiado y configuramos el template de acuerdo a las necesidades.
+
+3.- Repetimos el paso 1 pero logueado como usuario root, y en la carpeta home, y despues repetimos el paso 2.
+> * `git clone --depth=1 https://github.com/romkatv/powerlevel10k.git ~/powerlevel10k`
+> * `echo 'source ~/powerlevel10k/powerlevel10k.zsh-theme' >>~/.zshrc`
 
 
 
