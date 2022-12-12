@@ -127,10 +127,10 @@
 > * `sudo apt install imagemagick -y`
 
 2.- Previsualizamos la imagen que vamos utlizar de fondo, con la herramienta kitty
-> * `kitty +kitten icat fondo1.jpg`
+> * `kitty +kitten icat fondo.jpg`
 
 3.- Agregamos la configuraciones de feh a bspwmrc para establecer inicio del fonfo.
-> * `echo "feh --bg-fill /home/usuario/Desktop/fondo/fondo1.jpg &" >> /home/usuario/.config/bspwm/bspwmrc`
+> * `echo "feh --bg-fill /home/usuario/Desktop/fondo/fondo.jpg &" >> /home/usuario/.config/bspwm/bspwmrc`
 
 4.- Descargamos el repositorio de [blue-sky](https://github.com/VaughnValle/blue-sky.git) en la carpeta downloads.
 > * `git clone https://github.com/VaughnValle/blue-sky.git`
