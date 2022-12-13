@@ -171,7 +171,7 @@
 > * `git clone --depth=1 https://github.com/romkatv/powerlevel10k.git ~/powerlevel10k`
 > * `echo 'source ~/powerlevel10k/powerlevel10k.zsh-theme' >>~/.zshrc`
 
-## Step 9 - instalando batcat, lsd y fzf.
+## Step 9 - Instalando batcat, lsd y fzf.
 
 1.- Configurar el archivo `~/.zshrc`
 > * [Configuración zshrc](https://github.com/alexandergrg/SetupParrot/blob/main/zshrc)
@@ -191,4 +191,9 @@
 
 6.- En el archivo `.config/bspwm/bspwmrc`, agrega al inicio la configuiración para java script
 > * `wmname LG3D &`
+
+## Step 9 - Configurando la Polybar
+
+1.- Configurar el archivo de la polybar launch.sh
+> * [Configuración launch.sh](https://github.com/alexandergrg/SetupParrot/blob/main/launch.sh)
 
