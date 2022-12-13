@@ -197,5 +197,7 @@
 1.- Configurar el archivo de la polybar ~/.config/polybar/launch.sh, recordar que el archivo debe tener permisos de ejecución
 > * [Configuración launch.sh](https://github.com/alexandergrg/SetupParrot/blob/main/launch.sh)
 
+2.- Configurar el archivo ~/.config/polybar/current.ini
+> * [Configuración current.ini](https://github.com/alexandergrg/SetupParrot/blob/main/current.ini)
 
 
