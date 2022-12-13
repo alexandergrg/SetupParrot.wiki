@@ -194,10 +194,12 @@
 
 ## Step 9 - Configurando la Polybar
 
-1.- Configurar el archivo de la polybar ~/.config/polybar/launch.sh, recordar que el archivo debe tener permisos de ejecución
+1.- Configurar el archivo de la polybar `~/.config/polybar/launch.sh`, recordar que el archivo debe tener permisos de ejecución
 > * [Configuración launch.sh](https://github.com/alexandergrg/SetupParrot/blob/main/launch.sh)
 
-2.- Configurar el archivo ~/.config/polybar/current.ini
+2.- Configurar el archivo `~/.config/polybar/current.ini`
 > * [Configuración current.ini](https://github.com/alexandergrg/SetupParrot/blob/main/current.ini)
 
+3.- Agregamos la configuración del arvchivo `~/.config/bin/ethernet_status.sh`
 
+> * [Config ethernet_status.sh](https://github.com/alexandergrg/SetupParrot/blob/main/ethernet_status.sh)
