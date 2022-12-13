@@ -194,6 +194,8 @@
 
 ## Step 9 - Configurando la Polybar
 
-1.- Configurar el archivo de la polybar launch.sh
+1.- Configurar el archivo de la polybar ~/.config/polybar/launch.sh, recordar que el archivo debe tener permisos de ejecución
 > * [Configuración launch.sh](https://github.com/alexandergrg/SetupParrot/blob/main/launch.sh)
+
+
 
