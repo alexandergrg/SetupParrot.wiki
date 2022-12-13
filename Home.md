@@ -205,3 +205,8 @@
 
 4.- Agregamos la configuración del archivo `~/.config/bin/hackthebox_status.sh`
 > * [Configuración hackthebox_status](https://github.com/alexandergrg/SetupParrot/blob/main/hackthebox_status.sh)
+
+## Step 10 - Creando nuevos módulos en la Polybar
+
+1.- Configurar el archivo target_to_hack.sh
+> * [Configuraciones target_to_hack](https://github.com/alexandergrg/SetupParrot/blob/main/target_to_hack.sh)
