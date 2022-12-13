@@ -201,5 +201,7 @@
 > * [Configuración current.ini](https://github.com/alexandergrg/SetupParrot/blob/main/current.ini)
 
 3.- Agregamos la configuración del arvchivo `~/.config/bin/ethernet_status.sh`
-
 > * [Config ethernet_status.sh](https://github.com/alexandergrg/SetupParrot/blob/main/ethernet_status.sh)
+
+4.- Agregamos la configuración del archivo `~/.config/bin/hackthebox_status.sh`
+> * [Configuración hackthebox_status](https://github.com/alexandergrg/SetupParrot/blob/main/hackthebox_status.sh)
