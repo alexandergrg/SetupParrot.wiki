@@ -253,3 +253,5 @@
 > * `sudo apt install i3lock -y`
 > * `sudo mv ~/Downloads/i3lock-fancy /opt`
 
+8.- Agregar la ruta `/opt/i3lock-fancy:`, en la variable $PATH, del archivo `/root/.zshrc`
+
