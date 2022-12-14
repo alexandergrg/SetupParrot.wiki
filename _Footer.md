@@ -1,0 +1,1 @@
+# Configración de setup parrot
