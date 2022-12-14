@@ -233,6 +233,8 @@
 > * `npm install tree-sitter-cli@0.18.3`
 > * `cd /opt`
 > * [Github nvim](https://github.com/neovim/neovim/releases/download/v0.8.1/nvim-linux64.tar.gz) # Descargar paquete nvim
-
+> * `mv /home/s3cur1ty3c/Downloads/nvim-linux64.tar.gz .`
+> * `tar -xf nvim-linux64.tar.gz`
+> * `rm -rf nvim-linux64.tar.gz`
  
 
