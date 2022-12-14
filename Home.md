@@ -239,7 +239,7 @@
 > * `cd nvim-linux64/bin`
 > * `./nvim --version` # Para verificar la versión y salimos de nvim
 
-5.- Descargar nvchad de Github 
+5.- Descargar nvchad de Github esto se debe ejecutar para usuario root y usuario local
 > * `rm -rf ~/.config/nvim`
 > * `git clone https://github.com/NvChad/NvChad ~/.config/nvim --depth 1`
 > * `./nvim` # Ejecutamos ./nvim para instalar 
