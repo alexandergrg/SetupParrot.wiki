@@ -231,7 +231,8 @@
 > * `apt remove neovim -y`
 > * `apt install npm -y`
 > * `npm install tree-sitter-cli@0.18.3`
-
+> * `cd /opt`
+> * [Github nvim](https://github.com/neovim/neovim/releases/download/v0.8.1/nvim-linux64.tar.gz) # Descargar paquete nvim
 
  
 
