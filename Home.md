@@ -210,3 +210,9 @@
 
 1.- Configurar el archivo target_to_hack.sh
 > * [Configuraciones target_to_hack](https://github.com/alexandergrg/SetupParrot/blob/main/target_to_hack.sh)
+
+## Step 11 - Instalando plugins en la ZSH, NVChad, Neovim, i3lock-fancy
+
+1.- Configurando el archivo workspace.ini
+> * Agregar las confiraciones del archivo [Configuracion workspace.ini](https://github.com/alexandergrg/SetupParrot/blob/main/workspace.ini)
+
