@@ -269,4 +269,6 @@
 
 _**Nota:**_ Selecionamos el tema nord. y presionamos `enter` para seleccionar y despues teclas `alt + a`
 
+<img width="287" alt="image" src="https://user-images.githubusercontent.com/12953259/207513250-387eb3d0-cc21-41e5-9ec3-88cfb0d4d775.png">
 
+_**Nota:**_ Verificamos el nuevo tema 
