@@ -240,5 +240,5 @@
 > * `./nvim --version` # Para verificar la versión y salimos de nvim
 
 5.- Descargar nvchad de Github 
-rm -rf ~/.config/nvim
-git clone https://github.com/NvChad/NvChad ~/.config/nvim --depth 1
+> * `rm -rf ~/.config/nvim`
+> * `git clone https://github.com/NvChad/NvChad ~/.config/nvim --depth 1`
