@@ -228,9 +228,9 @@
 3.- Actualizar la configuración de la [zshrc](https://github.com/alexandergrg/SetupParrot/blob/main/zshrc)
 
 4.- Instalación NeoVIM, ejecutar este proceso como usuario root. `sudo su`
-apt remove neovim -y
-apt install npm -y
-npm install tree-sitter-cli@0.18.3
+> * `apt remove neovim -y`
+> * `apt install npm -y`
+> * `npm install tree-sitter-cli@0.18.3`
 
 
  
