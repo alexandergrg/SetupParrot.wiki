@@ -250,5 +250,5 @@
 > * `git clone https://github.com/meskarune/i3lock-fancy.git` # en la carpeta Downloads
 > * `cd i3lock-fancy`
 > * `sudo make install`
-> * `sudo apt install 13lock -y`
+> * `sudo apt install i3lock -y`
 
