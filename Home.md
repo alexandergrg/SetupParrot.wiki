@@ -248,6 +248,7 @@
 
 7.- Configuración de i3lock-fancy, descargar [Github i3lock-fancy](https://github.com/meskarune/i3lock-fancy.git)
 > * `git clone https://github.com/meskarune/i3lock-fancy.git` # en la carpeta Downloads
+> * `cd i3lock-fancy`
 > * `sudo make install`
 > * `sudo apt install 13lock -y`
 
