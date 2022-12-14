@@ -244,4 +244,9 @@
 > * `git clone https://github.com/NvChad/NvChad ~/.config/nvim --depth 1`
 > * `./nvim` # Ejecutamos ./nvim para instalar 
 
-6.- Agregar la ruta `/opt/nvim-linux64/bin:`, en la variable PATH, del archivo `/root/.zshrc`
+6.- Agregar la ruta `/opt/nvim-linux64/bin:`, en la variable $PATH, del archivo `/root/.zshrc`
+
+7.- Configuración de i3lock-fancy, descargar [Github i3lock-fancy](https://github.com/meskarune/i3lock-fancy.git)
+> * `git clone https://github.com/meskarune/i3lock-fancy.git` # en la carpeta Downloads
+
+
