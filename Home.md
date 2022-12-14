@@ -216,3 +216,10 @@
 1.- Configurando el archivo workspace.ini
 > * Agregar las confiraciones del archivo [Configuracion workspace.ini](https://github.com/alexandergrg/SetupParrot/blob/main/workspace.ini)
 
+2.- Agregamos el plugin de la sudo zsh [GitHub sudo-zsh](https://github.com/ohmyzsh/ohmyzsh/blob/master/plugins/sudo/sudo.plugin.zsh)
+> * Cambiamos de usuario a usuarrio root, `sudo -i`
+> * `cd /usr/share ` # Ingresamos a la carpeta share
+> * `mkdir zsh-sudo` # Crear la carpeta y dar permisos al usuario no logueano no root.
+> * `chown s3cur1ty3c:s3cur1ty3c zsh-sudo`
+> * `exit` # Salir de usuario root
+
