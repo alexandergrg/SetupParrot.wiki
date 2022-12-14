@@ -251,4 +251,5 @@
 > * `cd i3lock-fancy`
 > * `sudo make install`
 > * `sudo apt install i3lock -y`
+> * `sudo mv ~/Downloads/i3lock-fancy /opt`
 
