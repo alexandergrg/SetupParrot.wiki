@@ -242,3 +242,6 @@
 5.- Descargar nvchad de Github 
 > * `rm -rf ~/.config/nvim`
 > * `git clone https://github.com/NvChad/NvChad ~/.config/nvim --depth 1`
+> * `./nvim` # Ejecutamos ./nvim para instalar 
+
+6.- Agregar la ruta `/opt/nvim-linux64/bin:`, en la variable PATH, del archivo `/root/.zshrc`
