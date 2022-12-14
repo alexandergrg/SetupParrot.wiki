@@ -223,3 +223,7 @@
 > * `chown s3cur1ty3c:s3cur1ty3c zsh-sudo`
 > * `exit` # Salir de usuario root
 > * `wget https://raw.githubusercontent.com/ohmyzsh/ohmyzsh/master/plugins/sudo/sudo.plugin.zsh`
+> * `chmod +x sudo.plugin.zsh`
+3.- Actualizar la configuración de la [zshrc](https://github.com/alexandergrg/SetupParrot/blob/main/zshrc)
+
+4.- Instalación NeoVIM
