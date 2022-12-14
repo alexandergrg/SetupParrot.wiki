@@ -258,7 +258,7 @@
 9.- Agregar la configuración `/root/.zshrc`
 > * `# i3lock-fancy`
 > * `super + shift + x`
-> * 	`i3lock-fancy`
+> * `  i3lock-fancy`
 
 
 
