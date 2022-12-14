@@ -236,5 +236,7 @@
 > * `mv /home/s3cur1ty3c/Downloads/nvim-linux64.tar.gz .`
 > * `tar -xf nvim-linux64.tar.gz`
 > * `rm -rf nvim-linux64.tar.gz`
+> * `cd nvim-linux64/bin`
+> * `./nvim --version`
  
 
