@@ -222,4 +222,4 @@
 > * `mkdir zsh-sudo` # Crear la carpeta y dar permisos al usuario no logueano no root.
 > * `chown s3cur1ty3c:s3cur1ty3c zsh-sudo`
 > * `exit` # Salir de usuario root
-
+> * `wget https://raw.githubusercontent.com/ohmyzsh/ohmyzsh/master/plugins/sudo/sudo.plugin.zsh`
