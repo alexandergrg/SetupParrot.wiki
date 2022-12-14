@@ -255,3 +255,10 @@
 
 8.- Agregar la ruta `/opt/i3lock-fancy:`, en la variable $PATH, del archivo `/root/.zshrc`
 
+9.- Agregar la configuración `/root/.zshrc`
+> * `# i3lock-fancy`
+> * `super + shift + x`
+> * 	`i3lock-fancy`
+
+
+
