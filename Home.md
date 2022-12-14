@@ -267,6 +267,6 @@
 
 <img width="484" alt="image" src="https://user-images.githubusercontent.com/12953259/207512269-09b7c3e7-a35d-4950-8258-2515c3fda2d2.png">
 
-
+_**Nota:**_ Selecionamos el tema nord. y presionamos `enter` para seleccionar y despues teclas `alt + a`
 
 
